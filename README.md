@@ -1,16 +1,20 @@
-# React + Vite
+# Humanity Archive — Break the Walls
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A cyberpunk brick-breaker set in 2046. Shatter each 16 × 8 corrupted sector wall to uncover its pixel art and recover a historical record.
 
-Currently, two official plugins are available:
+## Run locally
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```sh
+npm install
+npm run dev
+```
 
-## React Compiler
+Use the left and right arrow keys (or A and D), or move the pointer over the game board, to control the paddle. Clear all 128 blocks to breach the next year.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Checks
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```sh
+npm test
+npm run lint
+npm run build
+```
